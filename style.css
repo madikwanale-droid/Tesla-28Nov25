@@ -1,0 +1,332 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+
+
+}
+/* NAVBAR */
+nav{
+  height: 40px;
+  padding: 10px 15px;
+  /* background-color: brown; */
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+    /* Logo */
+    .logo{
+      height: 14px;
+    }
+    /* Menu */
+    .menu a{
+      /* margin: 5px; */
+      text-decoration: none;
+
+      color: black;
+      font-weight: 500;
+      font-size: small;
+      padding: 7px 15px;
+      
+
+      transition: background-color 0.2s, border-radius 0.2s;
+      }
+    .menu a:hover{
+      background-color: rgb(248, 243, 243);
+      border-radius: 2px;
+    }
+    /* Icons */
+    .material-symbols-outlined{
+      margin: 5px;
+    }
+    /* tablet view */
+    .menu-tablet-view{
+      display: none;
+    }
+/* MAIN: */
+/* HERO SECTION */
+#hero{
+  background-image: url(assets/Homepage-Promo-Meet-Model-Y-Desktop.avif);
+  background-position: center;
+  background-size: cover;
+  /* width: 100%; */
+  height:70vh;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: center; */
+}
+  #hero > h1{
+    font-size: 56px;
+    font-weight: 500;
+    margin-top: 30px;
+  }
+  #hero div button:nth-child(1), .model-cards button:nth-child(1), .discover-button button:nth-child(1){
+    background-color: #3e6ae1;
+    border: none;
+    border-radius: 3px;
+
+    color: white;
+    font-weight: 600;
+
+    padding: 4px;
+    width: 200px;
+    height: 40px;
+
+    transition: background-color 0.5s;
+  }
+  #hero div button:nth-child(1):hover, .model-cards button:nth-child(1):hover, .discover-button button:nth-child(1):hover {
+    background-color: #3256b8;
+  }
+    #hero div button:nth-child(2), .model-cards button:nth-child(2), .mini-card-button, .discover-button button:nth-child(2) {
+      background-color: white;
+      border: none;
+      border-radius: 3px;
+
+      color: rgb(101, 101, 101);
+      font-weight: 600;
+
+      padding: 4px;
+      width: 200px;
+      height: 40px;
+      transition: background-color 0.5s;
+    }
+  #hero div button:nth-child(2):hover, .model-cards button:nth-child(2):hover, .mini-card-button:hover{
+    background-color: rgb(231, 231, 231);
+  }
+
+
+
+/* MODEL SECTION */
+#model{
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 8px;
+  
+
+}
+.model-cards{
+  border-radius: 6px;
+
+  width: 982px;
+  height: 520px;
+  padding: 6px 20px;
+  margin: 10px;
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  flex: 0 0 auto;
+  /* min-width: 982px; */
+  box-sizing: border-box;
+}
+.model-cards > p{
+  font-weight: 600;
+}
+.low-corner{
+  margin-bottom: 10px;
+
+}
+.low-corner > h1{
+  margin: 0px;
+}
+.low-corner > a{
+  color: white;
+}
+.low-corner-button{
+  margin-top: 15px;
+}
+
+
+#model-1{
+  background-image: url(assets/Homepage-Card-Model-3-Desktop-US-v2.avif);
+  background-position: center;
+  background-size: cover;
+
+}
+#model-2{
+  background-image: url(assets/Homepage-Card-Model-Y-Desktop-US-v2.avif);
+  background-position: center;
+  background-size: cover;
+}#model-3{
+  background-image: url(assets/Homepage-Card-Cybertruck-Desktop-US-v3.avif);
+  background-position: center;
+  background-size: cover;
+}#model-4{
+  background-image: url(assets/Homepage-Card-Model-X-New-Desktop-US-v4.avif);
+  background-position: center;
+  background-size: cover;
+}
+#model-5{
+  background-image: url(assets/Homepage-Card-Model-S-Desktop-US-v3.avif);
+  background-position: center;
+  background-size: cover;
+}
+
+#mini-cards{
+  height: 296px;
+  padding: 48px 0px 48px 0px;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mini-card{
+  width: 40%;
+  height: 248px;
+
+  background-color: rgb(247, 245, 245);
+  display: flex;
+  justify-content: space-around;
+  padding: 20px 10px;
+  margin: 10px;
+  border-radius: 9px;
+
+  /* font-size: large; */
+  
+}
+
+.mini-card > img{
+  width: 100px;
+  height: 150px;
+  
+
+  /* text-align: center; */
+}
+.mini-card h1{
+  margin-bottom: 0px;
+}
+.mini-card p{
+  color: rgb(78, 78, 78);
+  margin: 0;
+}
+.mini-card-button{
+  width: 230px;
+  margin-top: 10px;
+}
+/* DISCOVER PAGE */
+#discover{
+  /* width: 771px;
+  height: 580px; */
+   width: 100vw;
+  height: 580px;
+
+  display: flex;
+}
+.discover-card{
+  display: flex;
+  align-items: flex-end;
+
+  border-radius: 15px;
+}
+#discover-card-1{
+  position: relative;
+  width: 771px;
+  height: 580px;
+  overflow: hidden;
+
+  margin-right: 25px;
+}
+#discover-card-1 video{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;  
+}
+
+#discover-card-1 .content {
+  position: relative;
+  z-index: 1;
+  color: white; 
+  padding: 20px;
+}
+#discover-card-2{
+  background-image: url(assets/Homepage-Features-Desktop.avif);
+  background-position: center;
+  background-size: cover;
+  color: white; 
+  padding: 20px;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+/* FOOTER SECTION */
+#footer{
+  width: 100vw;
+  height: 150px;
+  margin-bottom: 100px;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: flex-end;
+
+  /* background-color: blueviolet; */
+}
+.footer-content{
+  display: flex;
+  justify-content: center;
+}
+.footer-content > a{
+  text-decoration: none;
+  color: rgb(56, 56, 56);
+  font-size: small;
+  margin: 10px;
+}
+
+#footer-buttons{
+  background-color: white;
+  height: 50px;
+  box-shadow: 0 -10px 20px -10px rgba(174, 172, 172, 0.5);
+
+  margin-top: 10px;
+  padding: 15px;
+  text-align: center;
+
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  left: 0;
+  z-index: 100;
+
+  display: flex;
+  justify-content: center;
+}
+#footer-buttons button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  border-style: solid ;
+  border-width: 1px;
+  border-color:  rgb(92, 94, 98);
+  border-radius: 3px;
+
+  padding: 5px;
+  margin: 5px;
+  width: 220px;
+  height: 40px;
+
+  color: rgb(55, 55, 57);
+  background-color: rgb(237, 237, 237);
+}
+#footer-buttons button svg{
+  width: 20px;
+  height: 20px;
+  margin: 5px;
+
+}
